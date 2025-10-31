@@ -1,0 +1,22 @@
+
+# Build
+/build/
+/out/
+/target/
+
+# IDEs
+/.idea/
+/*.iml
+/.classpath
+/.project
+/.settings/
+
+# OS
+.DS_Store
+
+# Gradle
+/.gradle/
+.gradle/
+/gradle/
+/gradlew
+/gradlew.bat
